@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.env.*
+
+# Data files are kept local
+data/*.csv
+data/*.tsv
+data/*.xlsx
+data/*.xls
+data/*.parquet
+data/*.feather
+
+# Generated model artifacts
+models/*.joblib
+models/*.pkl
+*.joblib
+*.pkl
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
